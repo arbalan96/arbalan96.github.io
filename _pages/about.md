@@ -40,5 +40,5 @@ My research concerns the **algorithmic analysis of infinite-state systems**. Suc
 * Developing tractable approximations when exact analysis is intractable, using tools from arithmetic theories
 * Applying these techniques to problems from verification, substructural logics, functional synthesis and AI planning
 
-Starting from August 2027, I will be joining the <a href="https://www.ntu.edu.sg/computing">College of Computing and Data Science (CCDS)</a> at the Nanyang Technological University (NTU), Singapore as a tenure-track Nanyang Assistant Professor.
+**Starting from August 2027, I will be joining the <a href="https://www.ntu.edu.sg/computing">College of Computing and Data Science (CCDS)</a> at the Nanyang Technological University (NTU), Singapore as a tenure-track Nanyang Assistant Professor.**
 
