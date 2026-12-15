@@ -33,7 +33,9 @@ redirect_from:
 # About me
 ----------
 
-Hi! I am a post-doctoral researcher at the Max Planck Institute for Software Systems (MPI-SWS), working with Rupak Majumdar. I received my Ph.D. *summa cum laude* from the Technical University of Munich in 2024, supervised by  Javier Esparza. From October 2024 to March 2025 I held a Vertretungsprofessur (interim professorship) at the Technical University of Munich. **Starting from August 2027, I will be joining the <a href="https://www.ntu.edu.sg/computing">College of Computing and Data Science (CCDS)</a> at the Nanyang Technological University (NTU), Singapore as a tenure-track Nanyang Assistant Professor.**
+Hi! I am a post-doctoral researcher at the Max Planck Institute for Software Systems (MPI-SWS), working with Rupak Majumdar. I received my Ph.D. *summa cum laude* from the Technical University of Munich in 2024, supervised by  Javier Esparza. From October 2024 to March 2025 I held a Vertretungsprofessur (interim professorship) at the Technical University of Munich.
+
+**Starting from August 2027, I will be joining the <a href="https://www.ntu.edu.sg/computing">College of Computing and Data Science (CCDS)</a> at the Nanyang Technological University (NTU), Singapore as a tenure-track Nanyang Assistant Professor.**
 
 My research concerns the **algorithmic analysis of infinite-state systems**. Such systems are models of computation whose state space is infinite, typically because they include unbounded data structures such as counters or stacks (e.g. vector addition systems, Petri nets and pushdown automata). My work focuses on
 * Designing optimal algorithms for analysing infinite-state systems, using tools from automata theory and well-quasi-orders
