@@ -18,7 +18,7 @@ A full publication list is available at [dblp](https://dblp.org/pid/215/5409.htm
 A. R. Balasubramanian, M. Raskin and T. Rubab<br>
 *Accepted at ICALP 2027*
 
-24. **Context-Bounded Plans for Hierarchical Task Networks**<br>
+24. **Context Bounded Plans for Hierarchical Task Networks**<br>
 A. R. Balasubramanian<br>
 *Accepted at AAAI 2027*
 
