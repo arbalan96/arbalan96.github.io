@@ -124,7 +124,9 @@ A. R. Balasubramanian<br>
 
 ### 2018
 
-2. **Parameterized Verification of Coverability in Well-Structured Broadcast Networks** [[paper](https://arxiv.org/abs/1809.03099v1)]<br. R. Balasubramanian<Symposium on Games, Automata, Logics and Formal Verification (GandALF): 2018*<br>
+2. **Parameterized Verification of Coverability in Well-Structured Broadcast Networks** [[paper](https://arxiv.org/abs/1809.03099v1)]<br>
+A. R. Balasubramanian<br>
+*Symposium on Games, Automata, Logics and Formal Verification (GandALF) 2018*<br>
 *<span style="color: blue;">Invited to Information and Computation special issue</span>*
 
 1. **Parameterized Verification of Synchronization in Constrained Reconfigurable Broadcast Networks** [[paper](https://link.springer.com/chapter/10.1007%2F978-3-319-89963-3_3)] [[arXiv](https://arxiv.org/abs/1802.08469)]<br>
